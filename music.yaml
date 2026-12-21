@@ -6,48 +6,48 @@ tracks:
   artist: Radiohead
   length: '4:11'
   art: data/images/music/2kRFrWaLWiKq48YYVdGcm8.jpg
-- id: 229OlhMbJGMy6rYq6OUJjg
-  title: Mazel Tov
-  artist: Oh! Dirty Fingers
-  length: '3:11'
-  art: data/images/music/229OlhMbJGMy6rYq6OUJjg.jpg
-- id: 1hAloWiinXLPQUJxrJReb1
-  title: アイドル
-  artist: YOASOBI
-  length: '3:31'
-  art: data/images/music/1hAloWiinXLPQUJxrJReb1.jpg
-- id: 1zd35Y44Blc1CwwVbW3Qnk
-  title: 群青
-  artist: YOASOBI
-  length: '4:08'
-  art: data/images/music/1zd35Y44Blc1CwwVbW3Qnk.jpg
-- id: 5B2rTms0JEIulMenXo0aD8
-  title: 新都人
-  artist: Hiperson
-  length: '5:42'
-  art: data/images/music/5B2rTms0JEIulMenXo0aD8.jpg
+- id: 3FjhFDc10fVW57bGnyEG98
+  title: 塵埃
+  artist: Faye Wong
+  length: '4:41'
+  art: data/images/music/3FjhFDc10fVW57bGnyEG98.jpg
+- id: 6knO5qeiP9FxaQfpGNuL5J
+  title: Interlude 2
+  artist: Faye Wong
+  length: '2:37'
+  art: data/images/music/6knO5qeiP9FxaQfpGNuL5J.jpg
 - id: 4Wgj6jzoI2gYlumXdYAB8U
   title: The National Anthem
   artist: Radiohead
   length: '5:51'
   art: data/images/music/4Wgj6jzoI2gYlumXdYAB8U.jpg
+- id: 1Xob9COHf73PEDiHLxM5nf
+  title: 童
+  artist: Faye Wong
+  length: '4:39'
+  art: data/images/music/1Xob9COHf73PEDiHLxM5nf.jpg
 - id: 0YJ9FWWHn9EfnN0lHwbzvV
   title: Jigsaw Falling Into Place
   artist: Radiohead
   length: '4:08'
   art: data/images/music/0YJ9FWWHn9EfnN0lHwbzvV.jpg
-- id: 55mW03rqsI9s3xUnuruF7G
-  title: Sherpa
-  artist: Angine de Poitrine
-  length: '5:43'
-  art: data/images/music/55mW03rqsI9s3xUnuruF7G.jpg
-- id: 5o126gjHW5VqsPQb7Rf2IM
-  title: Instant Crush (feat. Julian Casablancas)
-  artist: Daft Punk, Julian Casablancas
-  length: '5:37'
-  art: data/images/music/5o126gjHW5VqsPQb7Rf2IM.jpg
+- id: 229OlhMbJGMy6rYq6OUJjg
+  title: Mazel Tov
+  artist: Oh! Dirty Fingers
+  length: '3:11'
+  art: data/images/music/229OlhMbJGMy6rYq6OUJjg.jpg
 - id: 5WGr8oEBp2RBrorc5ZEx1K
   title: Trinidad
   artist: Geese
   length: '3:44'
   art: data/images/music/5WGr8oEBp2RBrorc5ZEx1K.jpg
+- id: 5o126gjHW5VqsPQb7Rf2IM
+  title: Instant Crush (feat. Julian Casablancas)
+  artist: Daft Punk, Julian Casablancas
+  length: '5:37'
+  art: data/images/music/5o126gjHW5VqsPQb7Rf2IM.jpg
+- id: 7JzmCjvB6bk48JghLyrg8N
+  title: Last Living Souls
+  artist: Gorillaz
+  length: '3:15'
+  art: data/images/music/7JzmCjvB6bk48JghLyrg8N.jpg
